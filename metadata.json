@@ -1,0 +1,6 @@
+{
+  "name": "VÉRA Premium E-Commerce",
+  "description": "A bespoke, human-designed luxury e-commerce experience for slow fashion, refined scents, and timeless objects, featuring a rich editorial layout, shopping cart, custom checkout, payment simulation, and an admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
